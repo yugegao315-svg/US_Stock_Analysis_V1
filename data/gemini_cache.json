@@ -1,117 +1,125 @@
 {
-  "date": "2026-12-10",
+  "date": "2026-12-11",
   "entries": {
-    "KHC": {
-      "fundamentalComment": "EPS與ROE皆為負值，顯示企業獲利能力極度疲弱，儘管殖利率偏高，但缺乏成長支撐，財務體質堪憂。",
-      "fundamentalScore": 10,
-      "technicalComment": "股價站穩各期均線且呈現多頭排列，技術指標強勢，目前乖離率適中，短線走勢處於明確上升趨勢中。",
-      "technicalScore": 45,
-      "overallComment": "技術面雖顯現多頭格局，但基本面虧損嚴重且ROE不佳，建議投資人需審慎評估長期持有風險，不宜盲目追價。",
-      "totalScore": 55
-    },
-    "ABBV": {
-      "fundamentalComment": "獲利維持正向且配發穩定股息，惟本益比偏高，評價面相對昂貴，成長力道需進一步觀察。",
-      "fundamentalScore": 25,
-      "technicalComment": "均線呈多頭排列且持續向上，短線乖離率合理，技術面維持強勢格局，有利於波段操作。",
-      "technicalScore": 45,
-      "overallComment": "技術面動能強勁支撐股價，但高本益比顯示股價溢價風險，建議在多頭趨勢下嚴控進場水位與停損。",
-      "totalScore": 70
-    },
-    "MCD": {
-      "fundamentalComment": "獲利表現穩健且EPS維持高檔，本益比處於合理區間，具備穩定的股息殖利率，長期投資價值明確。",
-      "fundamentalScore": 42,
-      "technicalComment": "股價站穩三條均線之上且均線呈多頭排列，技術指標呈現強勢格局，短線乖離率健康，走勢穩健向上。",
-      "technicalScore": 45,
-      "overallComment": "麥當勞展現強勁的防禦型成長特質，基本面與技術面同步呈現多頭趨勢，適合作為資產組合的穩健核心配置。",
-      "totalScore": 87
-    },
-    "APP": {
-      "fundamentalComment": "獲利能力極強，ROE高達210%，EPS表現穩健且本益比尚屬合理，基本面相當扎實。",
-      "fundamentalScore": 45,
-      "technicalComment": "均線呈多頭趨勢，惟乖離率過高顯示短線過熱，進入技術性修正風險增加。",
-      "technicalScore": 35,
-      "overallComment": "公司營運體質強勁，但短線漲勢過猛導致乖離偏大，建議等待拉回均線附近再佈局。",
-      "totalScore": 80
-    },
-    "RTX": {
-      "fundamentalComment": "EPS獲利表現穩定，ROE處於12.85%的普通區間，惟本益比逾33倍偏高，估值稍顯昂貴。",
-      "fundamentalScore": 30,
-      "technicalComment": "股價穩守於三條主要均線之上且呈現多頭排列，乖離率適中，技術面強勢且處於穩定上升趨勢。",
-      "technicalScore": 45,
-      "overallComment": "技術指標強勁支撐股價走勢，但基本面估值偏高，建議採取逢回布局策略，並密切關注後續獲利成長空間。",
+    "MPWR": {
+      "fundamentalComment": "公司獲利能力強勁且ROE逾24%，展現高成長體質；惟目前本益比偏高，評價面相對昂貴，需留意獲利增長能否支撐高估值。",
+      "fundamentalScore": 35,
+      "technicalComment": "股價站上30及60日均線且趨勢上揚，短期多頭架構明確，乖離率適中無過熱風險，惟需觀察100日均線能否止跌回穩。",
+      "technicalScore": 40,
+      "overallComment": "基本面具備高成長動能，技術面多頭排列格局成形，整體偏向強勢，建議關注後續財報表現以確認高本益比合理性。",
       "totalScore": 75
     },
-    "DIS": {
-      "fundamentalComment": "獲利轉正且本益比尚在合理區間，惟ROE不到10%表現偏弱，獲利能力仍有待提升。",
-      "fundamentalScore": 25,
-      "technicalComment": "均線呈現多頭排列且持續上揚，短線乖離率適中，技術面強勢，維持多頭趨勢。",
-      "technicalScore": 45,
-      "overallComment": "技術面強勢多頭格局明確，基本面表現平穩但獲利能力有成長空間，建議續抱並觀察營收動能。",
-      "totalScore": 70
-    },
-    "WELL": {
-      "fundamentalComment": "EPS雖為正但獲利能力偏低，ROE未達10%門檻，且本益比高達106倍，估值顯著偏貴。",
-      "fundamentalScore": 15,
-      "technicalComment": "股價站上所有主要均線並呈多頭排列，乖離率適中，短線技術型態呈現強勢多頭格局。",
-      "technicalScore": 45,
-      "overallComment": "技術面強勢支撐股價，但基本面估值過高且獲利能力疲弱，建議投資人留意追高風險，並嚴守停損。",
-      "totalScore": 60
-    },
-    "VZ": {
-      "fundamentalComment": "獲利穩定且ROE表現穩健，本益比合理，具備高殖利率優勢，展現防禦型成長股價值。",
-      "fundamentalScore": 42,
-      "technicalComment": "股價站穩均線且短中期走勢回暖，乖離率適中，惟60日線尚需時間扭轉，整體呈震盪偏多格局。",
-      "technicalScore": 38,
-      "overallComment": "基本面穩健提供下檔保護，技術面多頭排列逐步成形，適合追求穩健收益與中長期佈局的投資人。",
-      "totalScore": 80
-    },
-    "MAR": {
-      "fundamentalComment": "獲利表現穩健，但本益比逾40倍偏高，且資產輕量化模式使ROE數據未揭露，估值壓力較大。",
-      "fundamentalScore": 25,
-      "technicalComment": "股價站上三條主要均線且呈多頭排列，乖離率適中，短中期趨勢呈現穩健向上的強勢格局。",
-      "technicalScore": 45,
-      "overallComment": "技術面處於多頭強勢區間，但基本面估值偏高，建議投資人留意財報成長動能能否支撐目前溢價。",
-      "totalScore": 70
-    },
-    "COST": {
-      "fundamentalComment": "獲利能力卓越，ROE高達28.4%表現強勁，惟本益比超過50倍反映估值偏高，需留意成長性是否足以支撐股價。",
-      "fundamentalScore": 38,
-      "technicalComment": "均線呈現完美多頭排列，股價穩站短中長期均線之上，乖離率適中，顯示趨勢明確且多頭格局穩健。",
-      "technicalScore": 48,
-      "overallComment": "COST經營績效穩健，技術面維持強勢多頭，雖當前估值較高，但憑藉優異ROE支撐，仍為適合長線持有的優質標的。",
-      "totalScore": 86
-    },
-    "IBM": {
-      "fundamentalComment": "獲利能力優異，ROE高達34.77%，EPS穩健且配息穩定，本益比處於合理偏高水準，基本面表現強勁。",
-      "fundamentalScore": 42,
-      "technicalComment": "均線呈現完美多頭排列，股價站穩所有長天期均線，雖短期乖離率偏高，但整體技術面呈現強勢向上格局。",
-      "technicalScore": 44,
-      "overallComment": "IBM基本面獲利動能佳，技術面處於強勢多頭趨勢，建議投資人留意短期乖離修正風險，逢回分批布局。",
-      "totalScore": 86
-    },
     "PDD": {
-      "fundamentalComment": "EPS表現強勁且ROE逾21%，本益比僅約9.6倍顯示估值相當具吸引力，基本面質優且具獲利成長動能。",
+      "fundamentalComment": "獲利能力穩健且ROE表現出色，本益比僅約10倍顯示股價具備高性價比，估值相對便宜。",
       "fundamentalScore": 45,
-      "technicalComment": "股價站上三條主要均線並呈多頭排列，乖離率適中且技術指標多頭訊號明確，短期技術趨勢強勁向上。",
+      "technicalComment": "均線呈現標準多頭排列，技術指標強勁且乖離率尚在合理區間，短線動能充足，走勢趨於強勢。",
       "technicalScore": 45,
-      "overallComment": "拼多多基本面獲利強勁且估值被低估，搭配目前穩健的多頭技術形態，整體操作策略可維持偏多看待。",
+      "overallComment": "基本面獲利高成長且估值極具吸引力，配合技術面完美的多頭架構，後市表現值得持續樂觀看待。",
       "totalScore": 90
     },
-    "PANW": {
-      "fundamentalComment": "獲利能力極低，ROE偏弱且本益比高達798倍，估值嚴重過高，缺乏基本面支撐。",
+    "GE": {
+      "fundamentalComment": "獲利能力極強，ROE高達50%且EPS穩健，惟本益比近40倍反映市場給予高估值，評價處於相對偏高水位。",
+      "fundamentalScore": 42,
+      "technicalComment": "股價站上短期及中期均線且呈多頭排列，乖離率適中未過熱，短期動能強勁，惟100日均線尚未翻揚需留意。",
+      "technicalScore": 40,
+      "overallComment": "公司營運基本面優異，技術面趨勢維持多頭格局，建議在股價拉回均線支撐時分批布局，長期展望正向。",
+      "totalScore": 82
+    },
+    "ABNB": {
+      "fundamentalComment": "獲利能力強勁，ROE高達35.79%且EPS表現優異，本益比合理，展現出高度的成長潛力與營運效率。",
+      "fundamentalScore": 45,
+      "technicalComment": "股價站上所有主要均線，且30/60/100MA呈現完美多頭排列，乖離率適中，短線趨勢偏向樂觀強勢。",
+      "technicalScore": 48,
+      "overallComment": "基本面強勁支撐股價，技術面多頭格局確立，量價結構有利於後市發展，適合中長期偏多配置。",
+      "totalScore": 93
+    },
+    "FER": {
+      "fundamentalComment": "獲利表現穩健且具備穩定配息能力，惟當前本益比偏高，評價面稍顯昂貴。",
+      "fundamentalScore": 32,
+      "technicalComment": "股價站穩短期與中期均線，呈現多頭趨勢，且乖離率適中，動能良好。",
+      "technicalScore": 42,
+      "overallComment": "技術面多頭格局確立，營運穩健但估值偏高，適合採取分批佈局策略並嚴守停損。",
+      "totalScore": 74
+    },
+    "TTWO": {
+      "fundamentalComment": "目前EPS與ROE皆為負值，財務體質呈現虧損狀態，且無殖利率支撐，基本面評價偏弱。",
       "fundamentalScore": 15,
-      "technicalComment": "均線呈多頭排列，惟乖離率達18.5%顯示短線過熱，技術面有拉回修正風險。",
+      "technicalComment": "股價站上30及60日線且均線上揚，技術面多頭排列轉強，惟100日線仍下彎，需持續觀察壓力。",
+      "technicalScore": 38,
+      "overallComment": "技術面出現多頭轉強訊號，但基本面因長期虧損缺乏支撐，投資應嚴設停損，關注營運轉機。",
+      "totalScore": 53
+    },
+    "APP": {
+      "fundamentalComment": "獲利能力極強，ROE高達210%，EPS表現穩健且本益比合理，基本面相當扎實。",
+      "fundamentalScore": 45,
+      "technicalComment": "均線呈強勢多頭排列，惟收盤價偏離30MA超過18%，短線乖離率過大有過熱風險。",
+      "technicalScore": 40,
+      "overallComment": "公司營運成長強勁，技術面呈現多頭格局，建議待乖離收斂後再分批佈局，以免短線追高。",
+      "totalScore": 85
+    },
+    "MMM": {
+      "fundamentalComment": "獲利能力優異且ROE極高，惟本益比略高於歷史平均，整體營運結構穩定，具長期投資價值。",
+      "fundamentalScore": 38,
+      "technicalComment": "均線呈現多頭排列且皆向上揚升，股價站穩關鍵支撐，技術面強勢，短線乖離率健康無過熱跡象。",
+      "technicalScore": 48,
+      "overallComment": "基本面表現穩健，技術面多頭格局確立，量價結構良好，建議可持續關注後續動能，屬績優偏多標的。",
+      "totalScore": 86
+    },
+    "RTX": {
+      "fundamentalComment": "獲利表現穩定，ROE處於中等水平，惟目前本益比逾33倍偏高，估值具備壓力。",
+      "fundamentalScore": 25,
+      "technicalComment": "股價站上所有主要均線並呈多頭排列，技術指標強勢，短線乖離率在健康區間。",
+      "technicalScore": 45,
+      "overallComment": "技術面呈現強勢多頭格局，足以支撐股價；建議留意高本益比帶來的回調風險，採分批佈局策略。",
+      "totalScore": 70
+    },
+    "REGN": {
+      "fundamentalComment": "獲利能力穩健，EPS表現強勁且本益比合理，ROE處於中段水準，整體財務體質優良。",
+      "fundamentalScore": 40,
+      "technicalComment": "均線呈現完美多頭排列，且乖離率處於健康區間，短中長線趨勢強勢向上，技術指標偏多。",
+      "technicalScore": 45,
+      "overallComment": "基本面穩健支撐股價，技術面多頭格局確立，長線成長潛力與動能同步看好，具投資價值。",
+      "totalScore": 85
+    },
+    "PANW": {
+      "fundamentalComment": "獲利能力指標偏弱，ROE僅2.44%且本益比高達771倍，估值過高使得基本面吸引力嚴重不足。",
+      "fundamentalScore": 15,
+      "technicalComment": "均線呈現多頭排列，惟乖離率達18%顯示短線過熱，進入技術性修正風險增加，建議留意回檔。",
       "technicalScore": 35,
-      "overallComment": "技術面雖維持多頭架構，但基本面估值過於昂貴且獲利能力差，建議謹慎觀察，避免高位追價。",
+      "overallComment": "技術面雖維持強勢多頭，但基本面估值過高且獲利指標乏善可陳，建議暫時觀望，切勿過度追價。",
       "totalScore": 50
     },
-    "ENTG": {
-      "fundamentalComment": "EPS維持正數但ROE僅9.55%偏弱，加上本益比高達52倍顯得估值過高，整體基本面表現平庸。",
-      "fundamentalScore": 22,
-      "technicalComment": "股價失守三條均線，且短線遭遇重挫跌幅顯著，雖均線長期呈現上揚，但短期賣壓沈重需謹慎應對。",
-      "technicalScore": 20,
-      "overallComment": "基本面估值過高且獲利能力平淡，技術面又遭逢均線破位，建議暫時避開等待築底訊號出現。",
-      "totalScore": 42
+    "VZ": {
+      "fundamentalComment": "獲利能力穩健，ROE表現適中且本益比合理，具備高殖利率優勢，屬於穩定的防禦型投資標的。",
+      "fundamentalScore": 42,
+      "technicalComment": "股價站穩關鍵均線，長短期趨勢呈現多頭排列，惟60日均線仍顯疲態，需留意後續扣抵壓力。",
+      "technicalScore": 38,
+      "overallComment": "基本面穩健提供下檔保護，技術面多頭架構明確，建議採取逢低佈局策略，以領取股息與價差雙利。",
+      "totalScore": 80
+    },
+    "META": {
+      "fundamentalComment": "EPS表現強勁且獲利穩定，ROE超過30%展現優異資本效率，本益比約22倍屬合理成長區間。",
+      "fundamentalScore": 45,
+      "technicalComment": "股價站穩關鍵均線，長短期趨勢向上，雖乖離率接近警戒區間但動能強勁，目前呈多頭格局。",
+      "technicalScore": 42,
+      "overallComment": "基本面獲利動能紮實，配合強勢的技術多頭排列，整體維持強勢向上格局，建議持續偏多操作。",
+      "totalScore": 87
+    },
+    "SHOP": {
+      "fundamentalComment": "EPS轉正獲利穩定，ROE處於中段水準，但本益比近百倍顯得估值過高，缺乏股息分配。",
+      "fundamentalScore": 25,
+      "technicalComment": "股價站上三條均線，且60與100MA呈上揚多頭，雖30MA下彎，整體強勢格局確立。",
+      "technicalScore": 40,
+      "overallComment": "技術面呈現多頭反彈力道，惟高本益比顯示估值偏貴，建議投資人留意追高風險，待獲利持續增長。",
+      "totalScore": 65
+    },
+    "FAST": {
+      "fundamentalComment": "獲利能力卓越，ROE逾35%展現極高資本效率，惟目前本益比偏高，評價稍嫌昂貴。",
+      "fundamentalScore": 38,
+      "technicalComment": "股價站上60日與100日均線，多頭排列格局成形，目前僅微幅修正於30日均線之下。",
+      "technicalScore": 40,
+      "overallComment": "公司營運體質強健且具配息能力，技術面轉強支撐股價，建議於修正拉回時逢低佈局。",
+      "totalScore": 78
     }
   }
 }
