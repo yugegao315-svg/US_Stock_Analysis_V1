@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-17T13:03:19.883746+00:00",
+  "updated": "2026-12-17T18:22:25.147161+00:00",
   "sectors": [
     {
       "name": "Indices",
@@ -7,30 +7,30 @@
         {
           "symbol": "ES",
           "name": "ES=F",
-          "price": 7122.5,
-          "changePercent": 2.15,
-          "marketCap": 0.21
+          "price": 7246.0,
+          "changePercent": 3.93,
+          "marketCap": 1.13
         },
         {
           "symbol": "NQ",
           "name": "NQ=F",
-          "price": 27021.25,
-          "changePercent": 2.94,
-          "marketCap": 0.13
+          "price": 27587.5,
+          "changePercent": 5.1,
+          "marketCap": 0.44
         },
         {
           "symbol": "YM",
           "name": "YM=F",
-          "price": 48645.0,
-          "changePercent": 1.48,
-          "marketCap": 0.02
+          "price": 49298.0,
+          "changePercent": 2.84,
+          "marketCap": 0.06
         },
         {
           "symbol": "RTY",
           "name": "RTY=F",
-          "price": 2645.2,
-          "changePercent": 1.47,
-          "marketCap": 0.02
+          "price": 2684.3,
+          "changePercent": 2.97,
+          "marketCap": 0.12
         }
       ]
     },
@@ -40,23 +40,23 @@
         {
           "symbol": "CL",
           "name": "CL=F",
-          "price": 79.99,
-          "changePercent": 2.11,
-          "marketCap": 0.06
+          "price": 80.75,
+          "changePercent": 3.08,
+          "marketCap": 0.16
         },
         {
           "symbol": "NG",
           "name": "NG=F",
-          "price": 3.77,
-          "changePercent": -3.39,
-          "marketCap": 0.03
+          "price": 3.61,
+          "changePercent": -7.39,
+          "marketCap": 0.14
         },
         {
           "symbol": "RB",
           "name": "RB=F",
           "price": 2.45,
-          "changePercent": 1.79,
-          "marketCap": 0.01
+          "changePercent": 1.88,
+          "marketCap": 0.03
         }
       ]
     },
@@ -66,23 +66,23 @@
         {
           "symbol": "GC",
           "name": "GC=F",
-          "price": 3703.2,
-          "changePercent": 1.77,
-          "marketCap": 0.05
+          "price": 3732.9,
+          "changePercent": 2.59,
+          "marketCap": 0.09
         },
         {
           "symbol": "SI",
           "name": "SI=F",
-          "price": 43.69,
-          "changePercent": 5.59,
-          "marketCap": 0.02
+          "price": 43.81,
+          "changePercent": 5.86,
+          "marketCap": 0.04
         },
         {
           "symbol": "HG",
           "name": "HG=F",
-          "price": 5.46,
-          "changePercent": 4.52,
-          "marketCap": 0.02
+          "price": 5.48,
+          "changePercent": 4.98,
+          "marketCap": 0.03
         }
       ]
     },
@@ -92,23 +92,23 @@
         {
           "symbol": "ZC",
           "name": "ZC=F",
-          "price": 439.0,
-          "changePercent": 0.29,
-          "marketCap": 0.02
+          "price": 439.25,
+          "changePercent": 0.34,
+          "marketCap": 0.12
         },
         {
           "symbol": "ZS",
           "name": "ZS=F",
-          "price": 1248.0,
-          "changePercent": 0.48,
-          "marketCap": 0.02
+          "price": 1254.5,
+          "changePercent": 1.01,
+          "marketCap": 0.09
         },
         {
           "symbol": "ZW",
           "name": "ZW=F",
-          "price": 547.5,
-          "changePercent": 0.23,
-          "marketCap": 0.01
+          "price": 550.5,
+          "changePercent": 0.78,
+          "marketCap": 0.06
         }
       ]
     },
@@ -120,21 +120,21 @@
           "name": "6E=F",
           "price": 1.08,
           "changePercent": 0.67,
-          "marketCap": 0.09
+          "marketCap": 0.19
         },
         {
           "symbol": "6J",
           "name": "6J=F",
           "price": 0.01,
-          "changePercent": 1.06,
-          "marketCap": 0.07
+          "changePercent": 0.87,
+          "marketCap": 0.18
         },
         {
           "symbol": "6B",
           "name": "6B=F",
           "price": 1.28,
-          "changePercent": 0.16,
-          "marketCap": 0.07
+          "changePercent": 0.22,
+          "marketCap": 0.13
         }
       ]
     },
@@ -144,16 +144,16 @@
         {
           "symbol": "ZB",
           "name": "ZB=F",
-          "price": 106.66,
-          "changePercent": -1.24,
-          "marketCap": 0.1
+          "price": 106.47,
+          "changePercent": -1.42,
+          "marketCap": 0.3
         },
         {
           "symbol": "ZN",
           "name": "ZN=F",
-          "price": 106.38,
-          "changePercent": -0.44,
-          "marketCap": 0.39
+          "price": 106.19,
+          "changePercent": -0.61,
+          "marketCap": 1.17
         }
       ]
     }
